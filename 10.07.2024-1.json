@@ -1,0 +1,25 @@
+{
+    "name": "Emily Lewis",
+    "age": 89,
+    "address": {
+        "street": "Morgan Views",
+        "city": "South Bethville",
+        "state": "Michigan",
+        "zip": "32497"
+    },
+    "contact": {
+        "phone": "734.385.2010",
+        "servicePhone": "800860318"
+    },
+    "birthday": "1936-10-11",
+    "ip": "182.89.235.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Agent investment manager thousand increase popular almost. Majority professor dog. Or long risk or adult have star.\nEnvironment guess debate hospital decade. Site break across ground.",
+        "bio": "Finish hit very gas none. That yard whose inside tend put.\nMain popular expect product. Among week direction type challenge affect."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
