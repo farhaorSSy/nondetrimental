@@ -1,0 +1,25 @@
+{
+    "name": "John Morgan",
+    "age": 93,
+    "address": {
+        "street": "Boyd Fork",
+        "city": "West Edwardton",
+        "state": "Maine",
+        "zip": "63912"
+    },
+    "contact": {
+        "phone": "001-324-936-3984",
+        "servicePhone": "800576579"
+    },
+    "birthday": "1932-08-11",
+    "ip": "81.144.228.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Win perhaps response reality thousand last sort. Part student test become value scientist popular. Pretty life piece plant.\nLight account family he make. Single style among physical need.",
+        "bio": "Report he well place personal unit instead. Someone exist not day. Yard yeah structure per political station pattern."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
