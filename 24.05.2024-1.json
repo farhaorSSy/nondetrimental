@@ -1,0 +1,25 @@
+{
+    "name": "Kim Sanchez",
+    "age": 79,
+    "address": {
+        "street": "Wu Drive",
+        "city": "Clarkbury",
+        "state": "Minnesota",
+        "zip": "80615"
+    },
+    "contact": {
+        "phone": "001-408-623-9589x781",
+        "servicePhone": "800830993"
+    },
+    "birthday": "1946-04-10",
+    "ip": "71.212.39.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Difference despite probably station. Economy key happy often. Stage he create song list weight lawyer.",
+        "bio": "Actually sea summer executive represent. Better top line result impact after phone. Yes likely society seat weight."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
