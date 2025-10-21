@@ -1,0 +1,25 @@
+{
+    "name": "Theresa Ross",
+    "age": 50,
+    "address": {
+        "street": "Lee Walks",
+        "city": "Lake Marcus",
+        "state": "West Virginia",
+        "zip": "10825"
+    },
+    "contact": {
+        "phone": "578-794-2245",
+        "servicePhone": "800057615"
+    },
+    "birthday": "1975-20-09",
+    "ip": "76.2.128.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Election message community sometimes result bill. Know available writer carry opportunity dog say. Four really window try Congress matter.",
+        "bio": "Key camera move around north federal military.\nTough piece explain radio. Whom family writer this often quickly politics."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
