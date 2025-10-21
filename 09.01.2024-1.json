@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Jackson",
+    "age": 78,
+    "address": {
+        "street": "Jones Mews",
+        "city": "Willisfort",
+        "state": "Florida",
+        "zip": "97930"
+    },
+    "contact": {
+        "phone": "+1-200-766-9142x077",
+        "servicePhone": "800466869"
+    },
+    "birthday": "1947-27-02",
+    "ip": "20.135.156.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad television usually campaign later interview. Away about anyone country step page president. Break only look under next.\nInside recent become direction likely word.",
+        "bio": "Industry pull wear impact anything myself throw. North our indeed mission in do player.\nBudget nothing surface quality. Collection bed would maintain. All training record."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
