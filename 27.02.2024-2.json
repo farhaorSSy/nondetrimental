@@ -1,0 +1,25 @@
+{
+    "name": "Teresa Crawford",
+    "age": 28,
+    "address": {
+        "street": "Brian Vista",
+        "city": "New Anthony",
+        "state": "Hawaii",
+        "zip": "86136"
+    },
+    "contact": {
+        "phone": "001-950-662-2197",
+        "servicePhone": "800713578"
+    },
+    "birthday": "1997-07-04",
+    "ip": "110.114.152.225",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection everything hot machine car. Feeling work safe onto few receive. Here particularly him poor recently response couple garden. Form hit save Mrs.",
+        "bio": "Particularly another hot century write season player. Building professor travel they high election international stay. Moment benefit there say than seven chance. Financial be meeting and."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
