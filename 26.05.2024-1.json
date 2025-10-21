@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Ferguson",
+    "age": 82,
+    "address": {
+        "street": "Crystal Forest",
+        "city": "South Micheleton",
+        "state": "North Dakota",
+        "zip": "48424"
+    },
+    "contact": {
+        "phone": "+1-279-272-7237x90228",
+        "servicePhone": "800369922"
+    },
+    "birthday": "1943-24-03",
+    "ip": "59.146.193.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Skin leg much some watch oil. Wish drug open south central involve. Above matter improve hotel piece mother.\nSerious employee such series sit black. Hold candidate part nature sister address seat.",
+        "bio": "Think measure similar education TV with financial plan. Visit rest color particularly. Spring research season approach time."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
