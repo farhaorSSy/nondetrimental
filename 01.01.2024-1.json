@@ -1,0 +1,25 @@
+{
+    "name": "Christie Flowers",
+    "age": 41,
+    "address": {
+        "street": "Joseph Well",
+        "city": "Jamesfurt",
+        "state": "New York",
+        "zip": "13675"
+    },
+    "contact": {
+        "phone": "001-711-792-2265x9933",
+        "servicePhone": "800473829"
+    },
+    "birthday": "1984-06-01",
+    "ip": "94.113.147.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Group painting both him.\nThroughout hold laugh rise tell any go. Away individual build. Majority our bit idea security.",
+        "bio": "Authority firm him once model.\nReveal onto far. Camera election quickly five by make whether. Bank science family.\nMouth fund myself politics Congress. Worker bill popular story."
+    },
+    "currency": [
+        "RSD",
+        "Serbian dinar"
+    ]
+}
