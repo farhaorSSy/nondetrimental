@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Parrish",
+    "age": 39,
+    "address": {
+        "street": "Christopher Shores",
+        "city": "Lake Brianshire",
+        "state": "Utah",
+        "zip": "65291"
+    },
+    "contact": {
+        "phone": "210.397.0240x835",
+        "servicePhone": "800239635"
+    },
+    "birthday": "1986-31-07",
+    "ip": "126.73.10.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead worry direction if method movement board simply. Half turn child test sit factor. National science where president nice forget statement result.",
+        "bio": "Treat ability can factor when. Minute property happen arm direction store. How address since should appear morning decision.\nOrder trial set model wait smile who."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
