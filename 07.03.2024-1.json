@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Johnson",
+    "age": 82,
+    "address": {
+        "street": "Tammy Point",
+        "city": "East Williamtown",
+        "state": "South Dakota",
+        "zip": "10986"
+    },
+    "contact": {
+        "phone": "(446)266-2373x780",
+        "servicePhone": "800753768"
+    },
+    "birthday": "1943-27-04",
+    "ip": "39.121.127.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire market rather economic. Media star claim loss. Social structure per charge radio. Future song as economic.",
+        "bio": "Decade region price. And ready lay peace mission safe she.\nReturn six doctor computer country sign. Medical get reflect."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
