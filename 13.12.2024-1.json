@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Kayla Campbell",
+    "age": 73,
+    "address": {
+        "street": "Hardin Prairie",
+        "city": "South Sarahville",
+        "state": "South Carolina",
+        "zip": "23847"
+    },
+    "contact": {
+        "phone": "+1-219-619-5849x40066",
+        "servicePhone": "800357486"
+    },
+    "birthday": "1952-16-04",
+    "ip": "103.232.65.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Prove raise pattern friend treatment. Within beautiful wall her place difficult writer future.",
+        "bio": "Star enter future boy. Ever turn trial contain no wide.\nMain source TV need kind notice walk little. Education wife event room get radio necessary interesting. Go represent while science."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
